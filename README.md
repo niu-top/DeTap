@@ -1,6 +1,13 @@
 # DeTap
 
+<p>
+  <img src="app/static/brand/detap-wordmark.svg" width="180" alt="DeTap 品牌标志">
+  <img src="app/static/brand/shenzhi-import.png" width="104" alt="DeTap 吉祥物沈栀">
+</p>
+
 DeTap 是 Windows 本地吉他扒谱与练习工具。它从音视频生成主音六线谱、和弦和节拍，也支持分轨试听、变速和 A–B 循环。
+
+技术栈为 **C# WinForms + WebView2、原生 HTML/CSS/JavaScript、Python 本地分析引擎**。启动链路、模型分工、文件格式与界面设计见 [DeTap 架构说明](ARCHITECTURE.md)。
 
 | 目录 | 职责 |
 | --- | --- |
