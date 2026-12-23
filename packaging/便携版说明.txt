@@ -1,0 +1,10 @@
+DeTap Windows x64 便携内测版
+
+保留完整目录，双击 DeTap.exe。浏览器会打开本机地址 http://127.0.0.1:18771/。
+项目和启动日志保存在 %LOCALAPPDATA%\DeTap。开发版 8771 的曲库单独保存，随包不带原有歌曲。
+内测版使用 CPU 分轨，首次分析与长音频处理时间会因电脑而异。
+
+此包用于内部测试。公开分发前需核对随包的 FFmpeg、模型权重和其他依赖的发布资料。
+FFmpeg 源码与授权说明：https://ffmpeg.org/legal.html
+Demucs：https://github.com/facebookresearch/demucs
+Beat This!：https://github.com/CPJKU/beat_this

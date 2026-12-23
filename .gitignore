@@ -1,0 +1,25 @@
+# Local projects, test recordings and exports
+/app/songs/
+/poc/out/
+/验证/
+
+# Packaged releases and model files
+/dist/
+/poc/models/
+/app/nmp.onnx
+*.onnx
+*.ckpt
+*.pth
+*.th
+
+# Developer environment
+/.playwright-cli/
+/.vscode/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.env
+.env.*
+Thumbs.db
